@@ -1,0 +1,23 @@
+{
+  "bankName": "DePro Banker",
+  "bankShortName": "DP", 
+  "bankTagline": "The future of digital banking, today.",
+  "logos": {
+    "primary": {
+      "text": "DP",
+      "src": "/logos/dpw.png",
+      "alt": "DePro Bank Logo"
+    },
+    "footer": {
+      "text": "DP",
+      "src": "/logos/dpw.png", 
+      "alt": "DePro Bank Footer Logo"
+    }
+  },
+  "contact": {
+    "supportEmail": "support@deprobank.com",
+    "businessEmail": "business@deprobank.com",
+    "phone": "+1-555-BANK-PRO"
+  },
+  "copyright": "2025 DePro Bank. All rights reserved."
+}
